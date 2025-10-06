@@ -1,0 +1,23 @@
+{
+  "name": "kite-gemini-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:mcp": "bun run src/mcp/server.ts",
+    "dev:bridge": "bun run src/bridge/geminiBridge.ts",
+    "dev": "bun run src/index.ts",
+    "web": "bun run src/server.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "kiteconnect": "^5.0.0",
+    "pino": "^9.4.0",
+    "pino-pretty": "^11.2.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.23",
+    "typescript": "^5.6.3"
+  }
+}
