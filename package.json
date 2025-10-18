@@ -1,0 +1,50 @@
+{
+  "name": "kite-gemini-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:mcp": "bun run src/mcp/server.ts",
+    "dev:bridge": "bun run src/bridge/geminiBridge.ts",
+    "dev": "bun run src/index.ts",
+    "web": "bun run src/server.ts",
+    "web:dev": "concurrently \"bun run src/server.ts\" \"npm --prefix frontend run dev\"",
+    "web:build": "npm --prefix frontend run build",
+    "web:preview": "npm --prefix frontend run preview",
+    "ppt": "bun run src/scripts/generatePPT.ts"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "kiteconnect": "^5.0.0",
+    "mongoose": "^8.19.1",
+    "pino": "^9.4.0",
+    "pino-pretty": "^11.2.2",
+    "pptxgenjs": "^4.0.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.7.2",
+    "bun-types": "^1.2.23",
+    "concurrently": "^9.1.2",
+    "rimraf": "^5.0.10",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "description": "## Web UI (Chat-like)",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
